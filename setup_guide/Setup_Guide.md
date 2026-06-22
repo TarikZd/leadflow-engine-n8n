@@ -71,4 +71,4 @@ Before setting up the VPS, create a secure tunnel in the Cloudflare Dashboard:
 
 ---
 
-> ⚖️ **FTC Affiliate Disclosure:** This guide contains affiliate links to the software tools required to run this operating system (Monday.com, Hostinger VPS, and Apify). If you sign up using these links, I earn a small commission at zero extra cost to you. This helps support the development of this OS!
+> ⚖️ **FTC Affiliate Disclosure:** This guide contains affiliate links to the software tools required to run this operating system (Monday.com and Apify). If you sign up using these links, I earn a small commission at zero extra cost to you. This helps support the development of this OS!

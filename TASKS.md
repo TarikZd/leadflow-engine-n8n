@@ -16,12 +16,12 @@ This document tracks all development tasks for this template. Strictly adhere to
 - [ ] **C1: [DESIGN] ⚡CRITICAL - Define n8n Workflow Architecture**
   - **Impact:** `blueprint/`
   - **Details:** Map out the full n8n workflow: Apify webhook trigger → data transformation → Monday.com item creation. Define all required nodes and credential placeholders.
-  - **Affiliate Check:** Requires Hostinger VPS affiliate link for self-hosting guide.
+  - **Affiliate Check:** N/A (Generic VPS self-hosting guide)
 
 - [ ] **C2: [CONTENT] ⚡CRITICAL - Draft Notion Dashboard Design**
   - **Impact:** `notion_workspace/`
   - **Details:** Design the Notion template page layout for the n8n edition. Must include the "Start Here" toggle, the Monday.com CRM embed, the Automation Control Panel (n8n self-hosted panel link), and the Apify scraper links.
-  - **Affiliate Check:** Monday.com, Apify, Hostinger affiliate links required.
+  - **Affiliate Check:** Monday.com, Apify affiliate links required.
 
 ### Blueprint
 - [ ] **H1: [AUTOMATION] 🔴 HIGH - Build n8n JSON Workflow Blueprint**
@@ -32,8 +32,8 @@ This document tracks all development tasks for this template. Strictly adhere to
 ### Content
 - [ ] **H2: [CONTENT] 🔴 HIGH - Draft Setup Guide (n8n Self-Hosted Edition)**
   - **Impact:** `setup_guide/`
-  - **Details:** Write the full buyer setup guide covering: (1) How to self-host n8n on a VPS (Hostinger), (2) How to import the workflow JSON, (3) How to connect Apify scraper webhook, (4) How to connect Monday.com API. Must include FTC disclosure and all affiliate links.
-  - **Affiliate Check:** ⚠️ Monday.com + Hostinger VPS + Apify affiliate links required.
+  - **Details:** Write the full buyer setup guide covering: (1) How to self-host n8n on a VPS (e.g. Hostinger/DigitalOcean), (2) How to import the workflow JSON, (3) How to connect Apify scraper webhook, (4) How to connect Monday.com API. Must include FTC disclosure and all affiliate links.
+  - **Affiliate Check:** ⚠️ Monday.com + Apify affiliate links required.
 
 ### Marketing
 - [ ] **H3: [MARKETING] 🔴 HIGH - Create Notion Marketplace Listing (n8n Edition)**
